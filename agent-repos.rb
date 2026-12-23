@@ -5,13 +5,13 @@
 class AgentRepos < Formula
   desc "Deterministic Go CLI/TUI control plane for multi-repo Git workspaces (also installs short `repos` alias)"
   homepage "https://github.com/mudssky/agent-repos"
-  version "0.17.0"
+  version "0.18.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mudssky/agent-repos/releases/download/v0.17.0/agent-repos_0.17.0_darwin_amd64.tar.gz"
-      sha256 "34c8f4b60a1bef643b58f1450cfe42c3e8ceb761cab229ecdd4726106019b418"
+      url "https://github.com/mudssky/agent-repos/releases/download/v0.18.0/agent-repos_0.18.0_darwin_amd64.tar.gz"
+      sha256 "1558bcef71e728aa21edee3f7f52e5969b9915d28c8aa01b45cf5180773e182c"
 
       define_method(:install) do
         bin.install "agent-repos"
@@ -19,8 +19,8 @@ class AgentRepos < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mudssky/agent-repos/releases/download/v0.17.0/agent-repos_0.17.0_darwin_arm64.tar.gz"
-      sha256 "3c02bb18c74d6a95735310d3e9c63cf4f42346564c7ca71256b1844c2d5e926e"
+      url "https://github.com/mudssky/agent-repos/releases/download/v0.18.0/agent-repos_0.18.0_darwin_arm64.tar.gz"
+      sha256 "83a135a2b1069b32f6c1d2940a43b2beffec06916b72dceb96a50022bebde0d5"
 
       define_method(:install) do
         bin.install "agent-repos"
@@ -31,16 +31,16 @@ class AgentRepos < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mudssky/agent-repos/releases/download/v0.17.0/agent-repos_0.17.0_linux_amd64.tar.gz"
-      sha256 "fe7fa755643807424ce50f1c19f9447bdf48cb70d3980b0e327ff640ce97059e"
+      url "https://github.com/mudssky/agent-repos/releases/download/v0.18.0/agent-repos_0.18.0_linux_amd64.tar.gz"
+      sha256 "025bcf0de41a5430e0bf3c64c9a545592970d04f50be8640827f5c438a5667e7"
       define_method(:install) do
         bin.install "agent-repos"
         bin.install_symlink "agent-repos" => "repos"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mudssky/agent-repos/releases/download/v0.17.0/agent-repos_0.17.0_linux_arm64.tar.gz"
-      sha256 "c06ae44b3dcc1ef38748adac3ce8c35aab9296ec885cefb22d397a29f1c0e4e4"
+      url "https://github.com/mudssky/agent-repos/releases/download/v0.18.0/agent-repos_0.18.0_linux_arm64.tar.gz"
+      sha256 "1c14b21b58fa2d747a6e1fc35c00e5e4ba3d0fa098965b60698159df879288ae"
       define_method(:install) do
         bin.install "agent-repos"
         bin.install_symlink "agent-repos" => "repos"
