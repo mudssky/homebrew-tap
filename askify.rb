@@ -5,21 +5,21 @@
 class Askify < Formula
   desc "Standalone human-in-the-loop review desk & centralized Ask hub for multi-agent AI workflows"
   homepage "https://github.com/mudssky/askify"
-  version "0.7.15"
+  version "0.7.16"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mudssky/askify/releases/download/v0.7.15/askify_0.7.15_darwin_amd64.tar.gz"
-      sha256 "bbebac74ac386ad585bfc5503a77cb8df1698db146103bbaa85ebc0ec1c0975c"
+      url "https://github.com/mudssky/askify/releases/download/v0.7.16/askify_0.7.16_darwin_amd64.tar.gz"
+      sha256 "f940ffa8d5f525af9005d1a94cce8134e8445c5bd7053b7bc7e34a7d14f0c2d3"
 
       define_method(:install) do
         bin.install "askify"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mudssky/askify/releases/download/v0.7.15/askify_0.7.15_darwin_arm64.tar.gz"
-      sha256 "5cd0ed326347a4800b4d03f436b2d5040db7b2f948596e1e620bedd2ae507643"
+      url "https://github.com/mudssky/askify/releases/download/v0.7.16/askify_0.7.16_darwin_arm64.tar.gz"
+      sha256 "0d087ef9491dd028f8bc71c6d595ce2421ec9ad02a76e4177a99acc33192d152"
 
       define_method(:install) do
         bin.install "askify"
@@ -29,16 +29,16 @@ class Askify < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mudssky/askify/releases/download/v0.7.15/askify_0.7.15_linux_amd64.tar.gz"
-      sha256 "a5073f3da049bd41a9a97ae455bf6858decf531362b395fe2d423f23501d0615"
+      url "https://github.com/mudssky/askify/releases/download/v0.7.16/askify_0.7.16_linux_amd64.tar.gz"
+      sha256 "2c4980bce5806cfe26969b87f63195400cc9cd1e28de7a8f62130e9aef7693cf"
 
       define_method(:install) do
         bin.install "askify"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mudssky/askify/releases/download/v0.7.15/askify_0.7.15_linux_arm64.tar.gz"
-      sha256 "9c1855d238f6bc4e47b1944f700ab59b5a3b4f920f316d3e333e9dcb03a149fd"
+      url "https://github.com/mudssky/askify/releases/download/v0.7.16/askify_0.7.16_linux_arm64.tar.gz"
+      sha256 "51ba54ac8478e62d4bf92b2645f12f10f0ae7a71eaaf725c249468ef0b97e4a8"
 
       define_method(:install) do
         bin.install "askify"
