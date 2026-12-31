@@ -1,10 +1,10 @@
 cask "melo" do
   arch arm: "aarch64"
 
-  version "2.3.0"
-  sha256 "6aa0e56f319f197257eb406e65071f4080d1b2186325f4dd6ce0d726924d4786"
+  version "2.4.0"
+  sha256 "32c8cc50f9842aa788d1acb58c3fbd2c59552d9b27fdd06a0656954a53cdefe1"
 
-  url "https://github.com/mudssky/melo/releases/download/v2.3.0/Melo_2.3.0_aarch64.dmg"
+  url "https://github.com/mudssky/melo/releases/download/v2.4.0/Melo_2.4.0_aarch64.dmg"
   name "Melo"
   desc "Personal Hi-Fi music player with pure-Rust audio engine and remote daemon support"
   homepage "https://github.com/mudssky/melo"
